@@ -5,13 +5,21 @@
 - Data Science Minor (_in progress_)
 
 ## Projects
-Soccer Career Performance (CS-215 Final Project):
-- Scrape FotMob website (or download if available) for data on a player's career (tbd)
-- Clean the data, make sure I am able to get the data specific to my project
+### Soccer Career Performance (CS-215 Final Project)
 
-#### Analyze the data by working through some questions:
-- How has this player's offensive production changed throughout their career?
-- At what age did this player reach their peak performance?
-- How does this player's performance differ in different teams and leagues?
-- How has this player's consistency changed throughout their career?
+[View my project repository and code](https://github.com/evansa2-ctrl/Soccer-Career-Performance)
 
+#### Introduction
+
+As a soccer player myself, I have always been interested in
+the statistics behind the game. For my final project, I
+decided to explore the performances of Erling Haaland and
+Cristiano Ronaldo using data from FotMob.
+
+#### Data Collection and Process
+
+I collected data from FotMob using Python and BeautifulSoup.
+After extracting and cleaning the data, I used Pandas and
+Matplotlib to analyze and visualize my findings. I also
+learned how to use a new package, mplsoccer, which allowed
+me to create shot maps and heatmaps.
